@@ -1,4 +1,8 @@
 var cleanList = function() {
+    for (var i = 0; i < wordList.length; i++) {
+        wordList[i].word = wordList[i].word.toLowerCase();
+    }
+
     var groupedList = Object.groupBy(wordList, ({ word }) =>
         word,
     );
